@@ -2,6 +2,6 @@
 
 # [Instalaciones](Instalaciones)
 
-# [Contacto](Contacto)
+# [Contacto](Contact)
 
 # [About](About)
